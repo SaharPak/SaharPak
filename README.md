@@ -26,6 +26,7 @@ Founder of [Tech Immigrants](https://techimmigrants.com) · n8n Ambassador · Pr
 
 | Project | What it does | Built with |
 | --- | --- | --- |
+| [**Community Dashboard**](https://github.com/SaharPak/ti-community-dashboard) · [view](https://ti-community-dashboard.pages.dev) | Shows growth, common topics and pain points in the Tech Immigrants Telegram community. | React, TypeScript, n8n |
 | [**Community Intelligence Warehouse**](https://github.com/SaharPak/TI-community-intelligence-warehouse) | Turns community conversations into searchable product insight. Public code uses synthetic data only. | Python, PostgreSQL, OpenSearch |
 | [**Persian Clip Finder**](https://github.com/SaharPak/persian-clip-finder) | Finds the best moments in long Persian videos and cuts them into subtitled short clips. | Python, Whisper, FFmpeg, Streamlit |
 
