@@ -33,7 +33,6 @@ Founder of [Tech Immigrants](https://techimmigrants.com) · n8n Ambassador · Pr
 
 | Project | What it does | Built with |
 | --- | --- | --- |
-| [**Founder School Agent**](https://github.com/SaharPak/founder-school-agent) · [demo](https://founder-school-agent.onrender.com) | Coaches founders, tests ideas and drafts event plans. | Node.js, Express |
 | [**Therapy Insight**](https://github.com/SaharPak/therapy-insight) | A private reflection journal, encrypted on your device, in English and Persian. | React, TypeScript, Web Crypto |
 | [**Readiness Coach**](https://github.com/SaharPak/readiness-coach) | Turns Oura ring data into a plain daily plan. | Next.js, TypeScript |
 
