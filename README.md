@@ -1,54 +1,46 @@
-<h1 align="center">Hi, I'm Sahar 👋</h1>
+# Hi, I'm Sahar 👋
 
-<p align="center">
-  <strong>Community & Ecosystem Builder · Product Manager</strong> based in Espoo, Finland<br/>
-  I build communities, and the products that serve them
-</p>
+**I build tech communities, run events that get the right people talking, and ship small products for the people in them.**
 
-<p align="center">
-  <a href="https://medium.com/@saharlead"><img alt="Medium" src="https://img.shields.io/badge/Medium-12100E?style=flat&logo=medium&logoColor=white" /></a>
-  <a href="https://www.youtube.com/@TechImmigrants"><img alt="YouTube" src="https://img.shields.io/badge/YouTube-FF0000?style=flat&logo=youtube&logoColor=white" /></a>
-</p>
+Founder of [Tech Immigrants](https://techimmigrants.com) · n8n Ambassador · Product manager · Based in Espoo, Finland
 
----
+[Website](https://saharpak.dev) · [Events](https://saharpak.dev/events) · [LinkedIn](https://www.linkedin.com/in/saharpak/) · [YouTube](https://www.youtube.com/@TechImmigrants) · [Medium](https://medium.com/@saharlead)
 
-### About me
+## What I'm focused on
 
-- 🌍 **Founder of Tech Immigrants**, a tech community I built from scratch to 53K+ followers across platforms, helping thousands of people land jobs and navigate careers in tech
-- 🤝 **n8n Ambassador**, funded to run local meetups. My mission: grow the Finnish startup ecosystem into a stronger Nordic and global one
-- 🚀 **Product Manager** at a unicorn B2B SaaS company (REST API & Identity), partnering across 10+ product teams and 500+ enterprise customers
-- 💡 I run communities like products: I measure the real pain points, then build the events, tools, and content that move people to action
-- 🔧 I build with **Cursor, Claude Code, n8n, Cloudflare** — bridging product thinking with hands-on building
+- **Community.** I founded Tech Immigrants in 2020 to help people build tech careers across borders. It has 53K+ combined followers across its channels and has hosted 200+ online sessions.
+- **Events.** I run executive roundtables, developer meetups and live broadcasts in Helsinki and online. Recent ones: the [AI Executive Roundtable](https://saharpak.dev/roundtable) at Futurice and the n8n Helsinki Meetup at Aiven.
+- **Products.** I turn problems I see in the community into small, useful tools, and build many of them in the open.
 
----
+## Projects
 
-### 🛠️ Featured Projects
+### For job seekers and builders
 
-| Project | Description | Stack |
-|---------|------------|-------|
-| 🌐 **Tech Immigrants Community** | 53K+ followers across [YouTube](https://www.youtube.com/@TechImmigrants), [Telegram channel](https://t.me/Tech_Immigrants), and [Telegram group](https://t.me/techimmigrants), built from zero | Community · Events · Content |
-| 🎯 **[cvroast.dev](https://github.com/SaharPak/cvroast-dev)** | AI-powered CV scoring tool. Free, no signup, open source (MIT) | Claude API · Cloudflare Pages/Functions |
-| 📝 **[TechImmigrants/cv-builder](https://github.com/TechImmigrants/cv-builder)** | Open-source CV builder, scaled with the community (36 contributors) | TypeScript · Open Source |
-| 👥 **[productbuilders.app](https://productbuilders.app)** | A space where product builders show their work and get feedback in live demo sessions | Community · Product |
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**CV Roast**](https://github.com/SaharPak/cvroast-dev) · [try it](https://cvroast.dev) | Scores a tech CV and suggests specific rewrites. Free, no signup. | JavaScript, Cloudflare Workers, Claude API |
+| [**CV Builder**](https://github.com/TechImmigrants/cv-builder) | Open-source CV builder made with Tech Immigrants contributors. | TypeScript |
+| [**Product Builders**](https://github.com/SaharPak/productbuilders-app) · [preview](https://productbuilders.app) | A place to share what you're building, get feedback and demo it live. Early preview. | Next.js, Supabase, Tailwind CSS |
 
----
+### For running a community
 
-### 🔧 Stack & Tools
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Community Intelligence Warehouse**](https://github.com/SaharPak/TI-community-intelligence-warehouse) | Turns community conversations into searchable product insight. Public code uses synthetic data only. | Python, PostgreSQL, OpenSearch |
+| [**Persian Clip Finder**](https://github.com/SaharPak/persian-clip-finder) | Finds the best moments in long Persian videos and cuts them into subtitled short clips. | Python, Whisper, FFmpeg, Streamlit |
 
-<p>
-  <img src="https://img.shields.io/badge/Cursor-000000?style=flat&logo=cursor&logoColor=white" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=flat&logo=cloudflare&logoColor=white" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" />
-</p>
+### Experiments
 
----
+| Project | What it does | Built with |
+| --- | --- | --- |
+| [**Founder School Agent**](https://github.com/SaharPak/founder-school-agent) · [demo](https://founder-school-agent.onrender.com) | Coaches founders, tests ideas and drafts event plans. | Node.js, Express |
+| [**Therapy Insight**](https://github.com/SaharPak/therapy-insight) | A private reflection journal, encrypted on your device, in English and Persian. | React, TypeScript, Web Crypto |
+| [**Readiness Coach**](https://github.com/SaharPak/readiness-coach) | Turns Oura ring data into a plain daily plan. | Next.js, TypeScript |
 
-### 🌱 What I'm working on
+## Background
 
-- Growing **Tech Immigrants** and bringing the community into more in-person events and meetups
-- Expanding from local events toward the broader **Nordic and global startup ecosystem**
-- Scaling **cv-builder** into a fully community-driven open-source product
-- Exploring agentic AI patterns and shipping small builder tools for founders
+My product work has been in B2B SaaS, including REST APIs and identity, with 10+ product teams and 500+ enterprise customers. I bring the same habits to communities: find the real problem, build something small, and measure whether it helped.
+
+## Let's talk
+
+I'm open to collaborating on community products, tech events, and tools for immigrant tech talent. The easiest way to reach me is [LinkedIn](https://www.linkedin.com/in/saharpak/).
